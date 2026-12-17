@@ -9,6 +9,12 @@ avatar by me.
 
 not actually good at them but these are my comfort zones: Verilog, M68K, C/C++, C#
 
+currently mainly uses C
+
+sometimes i also write a little bit of Javascript and Python code
+
+havent vibe-coded anything yet xwx
+
 ---
 
 hobbyist programmer...
